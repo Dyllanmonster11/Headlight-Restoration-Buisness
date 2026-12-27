@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delaware Headlight Restoration</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080b10;color:white;font-family:Arial,sans-serif;line-height:1.6}
+header{text-align:center;padding:25px;background:#111923;border-bottom:2px solid #19aaff}
+header h1{color:#19aaff;font-size:25px}
+.hero{text-align:center;padding:80px 20px;background:linear-gradient(135deg,#10243a,#080b10)}
+.hero h2{font-size:36px}
+.hero p{color:#ccc}
+.price{font-size:55px;font-weight:bold;color:#19aaff}
+.button{display:inline-block;background:#19aaff;color:#06101a;padding:14px 25px;border-radius:8px;text-decoration:none;font-weight:bold}
+section{text-align:center;padding:45px 20px}
+h2{color:#19aaff}
+.services{display:grid;gap:15px;max-width:800px;margin:auto}
+.service{background:#131d29;padding:25px;border-radius:10px}
+form{max-width:500px;margin:auto;display:grid;gap:14px}
+input,textarea{width:100%;padding:15px;background:#111923;color:white;border:1px solid #34465b;border-radius:7px;font-size:16px}
+textarea{min-height:120px}
+button{padding:15px;background:#19aaff;border:0;border-radius:7px;font-size:17px;font-weight:bold;cursor:pointer}
+.contact a{color:#19aaff}
+footer{text-align:center;padding:25px;background:#111923;color:#aaa}
+</style>
+</head>
+<body>
+
+<header>
+<h1>DELAWARE HEADLIGHT RESTORATION</h1>
+<p>Bringing Your Headlights Back to Life</p>
+</header>
+
+<div class="hero">
+<h2>Restore Your Headlights</h2>
+<p>Bring cloudy and faded headlights back to life.</p>
+<div class="price">$100</div>
+<p>Per Vehicle</p>
+<a href="#booking" class="button">Book Now</a>
+</div>
+
+<section>
+<h2>Our Services</h2>
+<div class="services">
+<div class="service">
+<h3>Headlight Restoration</h3>
+<p>Restore the clarity of cloudy headlights.</p>
+</div>
+<div class="service">
+<h3>Improved Appearance</h3>
+<p>Give your vehicle a cleaner look.</p>
+</div>
+<div class="service">
+<h3>Affordable Pricing</h3>
+<p>Just $100 per vehicle.</p>
+</div>
+</div>
+</section>
+
+<section id="booking">
+<h2>Request an Appointment</h2>
+<p>Fill out the form and we'll contact you.</p>
+<br>
+<form action="https://formspree.io/f/xkjbkbyl" method="POST">
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<input type="tel" name="phone" placeholder="Phone Number" required>
+<input type="text" name="vehicle" placeholder="Vehicle Year, Make and Model" required>
+<textarea name="message" placeholder="Tell us about your headlights"></textarea>
+<button type="submit">Send Appointment Request</button>
+</form>
+</section>
+
+<section class="contact">
+<h2>Contact Us</h2>
+<p>Located in Delaware</p>
+<p>Phone: <a href="tel:6095091253">609-509-1253</a></p>
+<p>Email: <a href="mailto:dyllanstokely31@gmail.com">dyllanstokely31@gmail.com</a></p>
+</section>
+
+<footer>
+<p>© 2026 Delaware Headlight Restoration</p>
+</footer>
+
+</body>
+</html>
